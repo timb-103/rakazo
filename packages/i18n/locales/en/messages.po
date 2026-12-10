@@ -1109,6 +1109,10 @@ msgstr "A kanban board of tickets your bots can work on"
 msgid "A model approves routine actions and asks you about the rest."
 msgstr "A model approves routine actions and asks you about the rest."
 
+#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+msgid "A product restock"
+msgstr "A product restock"
+
 #: apps/mobile/lib/thread/send/thread-send.ts
 #: apps/web/src/pages/shell/composer/use-composer-actions.ts
 msgid "A reply can quote up to {MAX_REPLY_QUOTES} passages."
@@ -2108,6 +2112,8 @@ msgid "Approve this server to let your agent use its tools."
 msgstr "Approve this server to let your agent use its tools."
 
 #: apps/mobile/components/cards/OutgoingDraftCard.tsx
+#: apps/mobile/components/thread/message-bubble.tsx
+#: apps/web/src/components/messages/AskCard.tsx
 #: apps/web/src/components/messages/OutgoingDraftCard.tsx
 #: apps/web/src/pages/plugins/PluginSubmissionsPanel.tsx
 msgid "Approved"
@@ -2696,6 +2702,11 @@ msgstr "Bound to bots"
 msgid "Bow tie"
 msgstr "Bow tie"
 
+#: apps/mobile/components/media/image-markup.tsx
+#: apps/web/src/pages/shell/chat/image-markup.tsx
+msgid "Box"
+msgstr "Box"
+
 #: apps/web/src/components/models/ProviderSettingsForm.tsx
 msgid "Brain label"
 msgstr "Brain label"
@@ -2900,6 +2911,7 @@ msgstr "Can't read images"
 #: apps/mobile/components/inbox/pinned-pages-section.tsx
 #: apps/mobile/components/integrations/add-custom-integration.tsx
 #: apps/mobile/components/integrations/mcp-oauth-client-setup.tsx
+#: apps/mobile/components/media/image-markup.tsx
 #: apps/mobile/components/messages/message-action-menu.tsx
 #: apps/mobile/components/models/model-providers.tsx
 #: apps/mobile/components/native/form-modal-sheet.tsx
@@ -2950,6 +2962,7 @@ msgstr "Can't read images"
 #: apps/web/src/pages/settings/PaymentWalletSettingsPanel.tsx
 #: apps/web/src/pages/shell/bots/create-bot-dialog.tsx
 #: apps/web/src/pages/shell/bots/memory-suggestions-section.tsx
+#: apps/web/src/pages/shell/chat/image-markup.tsx
 #: apps/web/src/pages/shell/create-delete-dialogs.tsx
 #: apps/web/src/pages/shell/meetings/meeting-calendar.tsx
 #: apps/web/src/pages/space/Calendar.tsx
@@ -5442,6 +5455,11 @@ msgstr "Could not search catalog"
 msgid "Could not search skills.sh."
 msgstr "Could not search skills.sh."
 
+#: apps/mobile/components/media/image-markup.tsx
+#: apps/web/src/pages/shell/chat/image-markup.tsx
+msgid "Could not send"
+msgstr "Could not send"
+
 #: apps/mobile/components/cards/secret-ask-sheet.tsx
 #: apps/mobile/components/thread/ask-block.tsx
 #: apps/mobile/components/vault/vault-item-editor.tsx
@@ -6789,6 +6807,11 @@ msgstr "Draft revision"
 msgid "Drag, drop, or paste an image"
 msgstr "Drag, drop, or paste an image"
 
+#: apps/mobile/components/media/image-markup.tsx
+#: apps/web/src/pages/shell/chat/image-markup.tsx
+msgid "Draw"
+msgstr "Draw"
+
 #: apps/mobile/components/bots/bot-profile-menu.tsx
 #: apps/web/src/pages/shell/chat/bot-context-menu.tsx
 msgid "Duplicate"
@@ -8093,6 +8116,10 @@ msgstr "In progress"
 msgid "In review"
 msgstr "In review"
 
+#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+msgid "In stock"
+msgstr "In stock"
+
 #. js-lingui-explicit-id
 #: packages/i18n/src/meeting-status.ts
 msgid "In the meeting"
@@ -8529,6 +8556,15 @@ msgstr "Large text pasted inline"
 #: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
 msgid "Last check {checkedAt}: {0}"
 msgstr "Last check {checkedAt}: {0}"
+
+#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+msgid "Last check {checkedAt}: {stock}"
+msgstr "Last check {checkedAt}: {stock}"
+
+#. placeholder {0}: restock.price
+#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+msgid "Last check {checkedAt}: {stock}, {0}"
+msgstr "Last check {checkedAt}: {stock}, {0}"
 
 #: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
 msgid "Last check {checkedAt}: changed"
@@ -9011,6 +9047,15 @@ msgstr "Manual"
 msgid "Manual setup required"
 msgstr "Manual setup required"
 
+#: apps/mobile/components/media/image-markup.tsx
+#: apps/web/src/pages/shell/chat/image-markup.tsx
+msgid "Mark"
+msgstr "Mark"
+
+#: apps/web/src/pages/shell/chat/image-markup.tsx
+msgid "Mark a spot"
+msgstr "Mark a spot"
+
 #: apps/web/src/pages/space/mail/MailThreadList.tsx
 #: apps/web/src/pages/space/mail/MailViewers.tsx
 msgid "Mark as read"
@@ -9036,6 +9081,11 @@ msgstr "Mark as Unread"
 #: apps/mobile/app/calendar/index.tsx
 msgid "Mark done"
 msgstr "Mark done"
+
+#: apps/mobile/components/media/image-artifact-viewer.tsx
+#: apps/web/src/pages/shell/chat/image-gallery.tsx
+msgid "Mark up"
+msgstr "Mark up"
 
 #: apps/web/src/components/messages/markdown-copy.tsx
 msgid "Markdown table"
@@ -10333,6 +10383,12 @@ msgstr "Not working"
 msgid "Not working"
 msgstr "Not working"
 
+#. placeholder {0}: index + 1
+#: apps/mobile/components/media/image-markup.tsx
+#: apps/web/src/pages/shell/chat/image-markup.tsx
+msgid "Note {0}"
+msgstr "Note {0}"
+
 #: apps/mobile/lib/calendar/new-event-sheet.tsx
 #: apps/mobile/lib/collections/crm-sheets.tsx
 #: apps/web/src/pages/space/Calendar.tsx
@@ -10382,6 +10438,19 @@ msgstr "notifications silenced"
 #: apps/mobile/components/bots/bot-avatar.tsx
 msgid "Notifications silenced"
 msgstr "Notifications silenced"
+
+#: apps/mobile/components/thread/products-block.tsx
+#: apps/web/src/pages/shell/chat/products-block.tsx
+msgid "Notify me"
+msgstr "Notify me"
+
+#: packages/i18n/src/restock-notify.ts
+msgid "Notify me when \"{title}\" ({variant}) is back in stock: {url}"
+msgstr "Notify me when \"{title}\" ({variant}) is back in stock: {url}"
+
+#: packages/i18n/src/restock-notify.ts
+msgid "Notify me when \"{title}\" is back in stock: {url}"
+msgstr "Notify me when \"{title}\" is back in stock: {url}"
 
 #: apps/web/src/components/vault/VaultItemDetail.tsx
 msgid "Number"
@@ -10819,6 +10888,12 @@ msgstr "Other computers"
 msgid "Other model…"
 msgstr "Other model…"
 
+#: apps/mobile/components/thread/products-block.tsx
+#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+#: apps/web/src/pages/shell/chat/products-block.tsx
+msgid "Out of stock"
+msgstr "Out of stock"
+
 #: apps/web/src/pages/settings/UsageSettingsPanel.tsx
 msgid "Output"
 msgstr "Output"
@@ -11205,9 +11280,11 @@ msgstr "Pick an MCP server"
 #: apps/mobile/app/collections/index.tsx
 #: apps/mobile/app/pages.tsx
 #: apps/mobile/components/inbox/bot-organize-modal.tsx
+#: apps/mobile/components/media/image-markup.tsx
 #: apps/mobile/lib/inbox/inbox-swipe.ts
 #: apps/web/src/components/pages/PagesList.tsx
 #: apps/web/src/pages/shell/chat/bot-context-menu.tsx
+#: apps/web/src/pages/shell/chat/image-markup.tsx
 msgid "Pin"
 msgstr "Pin"
 
@@ -13161,9 +13238,11 @@ msgstr "Self-hosting guide"
 #: apps/mobile/components/cards/OutgoingDraftCard.tsx
 #: apps/mobile/components/cards/PhoneCallCard.tsx
 #: apps/mobile/components/composer/thread-composer.tsx
+#: apps/mobile/components/media/image-markup.tsx
 #: apps/web/src/components/messages/AskCard.tsx
 #: apps/web/src/components/messages/OutgoingDraftCard.tsx
 #: apps/web/src/components/phone-calls/PhoneCallCard.tsx
+#: apps/web/src/pages/shell/chat/image-markup.tsx
 #: apps/web/src/pages/shell/composer/composer-parts.tsx
 #: apps/web/src/pages/space/mail/MailViewers.tsx
 msgid "Send"
@@ -14148,6 +14227,10 @@ msgstr "Status"
 #: apps/web/src/components/teach/SkillDraftCard.tsx
 msgid "Steps"
 msgstr "Steps"
+
+#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+msgid "Stock unknown"
+msgstr "Stock unknown"
 
 #: apps/mobile/components/calls/voice-player-bar.tsx
 #: apps/mobile/components/thread/special-message-card.tsx
@@ -15411,6 +15494,7 @@ msgstr "Try again"
 #: apps/mobile/components/media/attachment-file.tsx
 #: apps/mobile/components/media/audio-attachment.tsx
 #: apps/mobile/components/media/image-artifact-viewer.tsx
+#: apps/mobile/components/media/image-markup.tsx
 #: apps/mobile/components/media/video-attachment.tsx
 #: apps/mobile/components/thread/message-bubble.tsx
 #: apps/mobile/components/thread/thread-header.tsx
@@ -15486,7 +15570,9 @@ msgid "Unavailable organization model"
 msgstr "Unavailable organization model"
 
 #: apps/mobile/components/cards/change-undo.tsx
+#: apps/mobile/components/media/image-markup.tsx
 #: apps/web/src/components/messages/AskCard.tsx
+#: apps/web/src/pages/shell/chat/image-markup.tsx
 msgid "Undo"
 msgstr "Undo"
 
@@ -15930,6 +16016,14 @@ msgstr "Variable name"
 msgid "Variables"
 msgstr "Variables"
 
+#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+msgid "Variant (optional)"
+msgstr "Variant (optional)"
+
+#: apps/web/src/lib/routines/routine-draft.ts
+msgid "Variant must be at most {RESTOCK_VARIANT_MAX} characters"
+msgstr "Variant must be at most {RESTOCK_VARIANT_MAX} characters"
+
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/app/(settings)/account.tsx
 #: apps/mobile/app/(settings)/space.tsx
@@ -16164,6 +16258,11 @@ msgstr "What it remembers"
 #: apps/web/src/components/teach/TeachComputerOverlay.tsx
 msgid "What result will you demonstrate?"
 msgstr "What result will you demonstrate?"
+
+#: apps/mobile/components/media/image-markup.tsx
+#: apps/web/src/pages/shell/chat/image-markup.tsx
+msgid "What should change?"
+msgstr "What should change?"
 
 #: apps/web/src/pages/routines/RoutineEditor.tsx
 msgid "What should this routine do each time it runs?"
